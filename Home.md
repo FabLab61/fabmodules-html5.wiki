@@ -12,6 +12,7 @@ After that you only need to install mod_server following the how to below.
 
 - [How to Install](./How-to-install)
 - [Troubleshooting](./Troubleshooting)
+- [API](./API)
 
 ## License
 
